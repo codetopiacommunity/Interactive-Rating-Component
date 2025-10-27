@@ -1,0 +1,2 @@
+- [Juliet Asiedu](https://github.com/AJ-254)
+- [Alfred Sena Sika](https://github.com/AlfredSenaSika)
